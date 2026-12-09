@@ -1,4 +1,4 @@
-# idop | Intelligent Digital Observation Protocol
+# idop | 지능형 디지털 관측 프로토콜 (Intelligent Digital Observation Protocol)
 
 idop 사업계획서, 기술백서 및 ChartPrediction 기술분석보고서를 모았습니다.
 한국어 문서가 원본이며, 영어 문서는 번역본입니다.
