@@ -14,7 +14,7 @@ All documents are originally written in Korean, with English translations provid
 |---|---|---|---|
 | 사업계획서 / Business Plan | v2.0 | [한글 PDF](./ko/IDOP_Business_Plan_v2.0_KR.pdf) | [English PDF](./en/IDOP_Business_Plan_v2.0_EN.pdf) |
 | 기술백서·토큰이코노미 / Whitepaper & Tokenomics | v2.0 | [한글 PDF](./ko/IDOP_Whitepaper_Tokenomics_v2.0_KR.pdf) | [English PDF](./en/IDOP_Whitepaper_Tokenomics_v2.0_EN.pdf) |
-| 자동매매 기술분석보고서 / Technical Report | v2.0 | [한글 PDF](./ko/IDOP_Technical_Report_v2.0_KR.pdf) | [English PDF](./en/IDOP_Technical_Report_v2.0_EN.pdf) |
+| 차트분석 기술분석보고서 / Technical Report | v2.0 | [한글 PDF](./ko/IDOP_Technical_Report_v2.0_KR.pdf) | [English PDF](./en/IDOP_Technical_Report_v2.0_EN.pdf) |
 | 논문 / Paper | v2.0 | [한글 PDF](./ko/IDOP_Theory_v2.0_KR.pdf) | [English PDF](./en/IDOP_Theory_v2.0_EN.pdf) |
 | 참고 문헌[1] / References[1] | v1.0 | [한글 PDF](./ko/IDOP_Technical_Report_v1.0_KR.pdf) | [English PDF](./en/IDOP_Technical_Report_v1.0_EN.pdf) |
 | 참고 문헌[2] / References[2] | v1.0 | [한글 PDF](./ko/IDOP_Technical_Report_v1.1_KR.pdf) | [English PDF](./en/IDOP_Technical_Report_v1.1_EN.pdf) |
