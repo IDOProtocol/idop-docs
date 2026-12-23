@@ -22,8 +22,8 @@ All documents are originally written in Korean, with English translations provid
 
 | 문서 / Document | 버전 / Version | 한국어 원본 | English translation |
 |---|---|---|---|
-| 무료 오픈소스 코드 / Open-source code | v68.0 | [ZIP](./src/ChartPrediction_v68_OpenSource_Public.zip) | [ZIP](./src/ChartPrediction_v68_OpenSource_Public.zip) |
-| 패치 업데이트 / Patch Update | v68.0 | [ZIP](./src/ChartPrediction_v68_OpenSource_Public_patch.zip) | [ZIP](./src/ChartPrediction_v68_OpenSource_Public_patch.zip) |
+| 무료 오픈소스 코드 / Open-source code | v69.0 | [ZIP](./src/ChartPrediction_v69_OpenSource_Public.zip) | [ZIP](./src/ChartPrediction_v69_OpenSource_Public.zip) |
+| 패치 업데이트 / Patch Update | v69.0 | [ZIP](./src/ChartPrediction_v69_OpenSource_Public_patch.zip) | [ZIP](./src/ChartPrediction_v69_OpenSource_Public_patch.zip) |
 | 사업계획서 / Business Plan | v4.0 | [한글 PDF](./ko/IDOP_Business_Plan_v4.0_KR.pdf) | [English PDF](./en/IDOP_Business_Plan_v4.0_EN.pdf) |
 | 기술백서·토큰이코노미 / Whitepaper & Tokenomics | v4.0 | [한글 PDF](./ko/IDOP_Whitepaper_Tokenomics_v4.0_KR.pdf) | [English PDF](./en/IDOP_Whitepaper_Tokenomics_v4.0_EN.pdf) |
 | 차트화면 기술분석보고서 / Technical Report | v4.0 | [한글 PDF](./ko/IDOP_Technical_Report_v4.0_KR.pdf) | [English PDF](./en/IDOP_Technical_Report_v4.0_EN.pdf) |
